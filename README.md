@@ -1,4 +1,4 @@
-# IT Support Troubleshooting Notes
+# IT Support Troubleshooting Notes (Dec 2026)
 
 A collection of straightforward, practical checklists and reference notes for day-to-day desktop and IT support tasks.
 
